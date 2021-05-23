@@ -53,10 +53,10 @@ produce a beep when it hits an obstacle.
 ## Table 5: Identified Functions
 |SL.NO| Functions|
 |-----|---------|
-|01|Walk around|
-|02|Music playing|
-|03|Sence obstacle and giving alarm|
-|04|Beep sound|                                      
+|01|Toy should walk around|
+|02|Music playing||
+|03|Sense obstacle and giving alarm|
+|04|Beep sound as alarm|                                      
 
  
        
