@@ -18,7 +18,7 @@ Interactive toy for children because the parents of certain family are having tr
 12|What are the other features do you need in that toy?|We want it to sense any obstacle that come across it and give alarm|function
 13|What actually do you mean as an alarm?|A beep sound|function
 
-1.2 Basic Survey and requirements
+
 
  
        
