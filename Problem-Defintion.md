@@ -49,6 +49,14 @@ produce a beep when it hits an obstacle.
 |5|Music must be on for 30 seconds at a time|
 |6|Music Audible range is of order 5 meters|
 
+ # 1.5 Establish Functions
+## Table 5: Identified Functions
+|SL.NO| Functions|
+|-----|---------|
+|01|Walk around|
+|02|Music playing|
+|03|Sence obstacle and giving alarm|
+|04|Beep sound|                                      
 
  
        
