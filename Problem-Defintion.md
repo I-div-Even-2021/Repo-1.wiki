@@ -19,6 +19,19 @@ Interactive toy for children because the parents of certain family are having tr
 13|What actually do you mean as an alarm?|A beep sound|function
 
 
+# Objectives
+
+## The main Objective of the toy is to divert the child's attention and maintain calmness.
+
+### In order to make the child calm, the following objectives are to be satisfied by the toy:
+
+|sl.No| Objectives|
+|-----|-----------|
+|01|The Toy should be light weight|
+|02|The Toy should be user-friendly|
+|03|The Toy should move around and must also have musical option|
+|04|The Toy should produce a beep sound when it hits any Obstacles|
+
 
  
        
