@@ -32,7 +32,7 @@ Interactive toy for children because the parents of certain family are having tr
 |03|The Toy should look like a cartoon one|
 
 ## Problem Definition version 1.1:-
-Design an interactive toy that must be light in weight , visually look like an animated one
+Design an interactive toy that must be light in weight , visually look like an cartoon one
 and should be user friendly.
 
 
@@ -47,6 +47,11 @@ and should be user friendly.
 |4|Operate under battery source|
 |5|Music must be on for 30 seconds at a time|
 |6|Music Audible range is of order 5 meters|
+
+## Problem definition version 1.2:-
+Design an interactive toy that must be light in wait , visually look like an animated one
+and should be user friendly.This is useful for a kid of age 2-3 years old , dimensions are (1.5)(1.5)(1.5) feet . The budget is around 5000 rupees.
+This toy work under battery source and music plays around 30 seconds at a time . This music play can be heard within 5 meters distance.
 
  # 1.5 Establish Functions
 ## Table 5: Identified Functions
