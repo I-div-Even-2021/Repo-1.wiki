@@ -2,6 +2,8 @@
 
 ## Project name : Interactive toy
 
+![](https://mothergeek-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2018/02/06134547/toys-1920x500.jpg)
+
 ### Participants
 |S.NO| Roll no| Name of student| USN Number|
 |----|--------|----------------|-----------|
