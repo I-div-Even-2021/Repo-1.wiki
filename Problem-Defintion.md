@@ -29,21 +29,25 @@ Interactive toy for children because the parents of certain family are having tr
 |-----|-----------|
 |01|The Toy should be light weight|
 |02|The Toy should be user-friendly|
-|03|The Toy should move around and must also have musical option|
+|03|The Toy should move around and must also have produce some musical sounds|
 |04|The Toy should produce a beep sound when it hits any Obstacle|
 
-## Identify constraints
+## Problem Definition version 1.1:-
+The need of hour is to design a toy for child, which is able to move around making some musical sounds,
+produce a beep when it hits an obstacle.
+
+
+# Identify constraints
 ## Identified constraints
 
-Table 3: Identified constraints
-|SL.no|Constraints|
+|SL.no| Constraints|
 |-----|-----------|
-1|Kid is of age 2-3 years old|
-2|Dimensions (1.5)(1.5)(1.5) cubic feet|
-3|Budget is of rupees 5000|
-4|Operate under battery source|
-5|Music must be on for 30 seconds at a time|
-6|Music Audible range is of order 5 meters|
+|1|Kid is of age 2-3 years old|
+|2|Dimensions (1.5)(1.5)(1.5) cubic feet|
+|3|Budget is of rupees 5000|
+|4|Operate under battery source|
+|5|Music must be on for 30 seconds at a time|
+|6|Music Audible range is of order 5 meters|
 
 
  
