@@ -5,5 +5,11 @@ Interactive toy for children because the parents of certain family are having tr
 |Sl.No| Questions| Answer| Objective/constraint/Function|
 |-----|----------|-------|------------------------------|
   1| What must be the weight of the toy?| As light as possible| objective
+2|Do you want the toy should be user friendly?|Yes | objective
+3| What is the age of your child?| 2-3 years old |constraint
+4|Visually how do you want to see that toy , as a robot or cartoon toy?|Cartoon toy| objective
+5|What must be the dimensions of the toy|1.5feet*1.5feet*1.5feet| constraint
+6|What must be your budget|Less than rupees 5000| constraint
+7|What do you want that toy should actually do?|Basically to walk around and should have music playing option too|function
  
        
