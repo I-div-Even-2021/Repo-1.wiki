@@ -29,12 +29,11 @@ Interactive toy for children because the parents of certain family are having tr
 |-----|-----------|
 |01|The Toy should be light weight|
 |02|The Toy should be user-friendly|
-|03|The Toy should move around and must also have produce some musical sounds|
-|04|The Toy should produce a beep sound when it hits any Obstacle|
+|03|The Toy should look like a cartoon one|
 
 ## Problem Definition version 1.1:-
-The need of hour is to design a toy for child, which is able to move around making some musical sounds,
-produce a beep when it hits an obstacle.
+Design an interactive toy that must be light in weight , visually look like an animated one
+and should be user friendly.
 
 
 # Identify constraints
