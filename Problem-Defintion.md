@@ -49,8 +49,8 @@ and should be user friendly.
 |6|Music Audible range is of order 5 meters|
 
 ## Problem definition version 1.2:-
-Design an interactive toy that must be light in wait , visually look like an animated one
-and should be user friendly.This is useful for a kid of age 2-3 years old , dimensions are (1.5)(1.5)(1.5) feet . The budget is around 5000 rupees.
+Design an interactive toy that must be light in weight , visually look like a cartoon one.
+and should be user friendly .This is useful for a kid of age 2-3 years old , dimensions are (1.5)(1.5)(1.5) feet . The budget is around 5000 rupees.
 This toy work under battery source and music plays around 30 seconds at a time . This music play can be heard within 5 meters distance.
 
  # 1.5 Establish Functions
@@ -60,7 +60,11 @@ This toy work under battery source and music plays around 30 seconds at a time .
 |01|Toy should walk around|
 |02|Music playing||
 |03|Sense obstacle and giving alarm|
-|04|Beep sound as alarm|                                      
+|04|Beep sound as alarm|    
 
- 
+## Problem definition 1.3 :-                                 
+
+Design an interactive toy that must be light in weight , visually look like a cartoon one.
+and should be user friendly .This is useful for a kid of age 2-3 years old , dimensions are (1.5)(1.5)(1.5) feet . The budget is around 5000 rupees.
+This toy work under battery source and music plays around 30 seconds at a time . This music play can be heard within 5 meters distance. Basically the toy should walk around and play music . Must be controlled using remote . It should also sense obstacle come across it and give an alarm of beep sound .
        
