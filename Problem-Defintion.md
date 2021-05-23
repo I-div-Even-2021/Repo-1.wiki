@@ -1,7 +1,7 @@
 ## Need statement:
 Interactive toy for children because the parents of certain family are having trouble handling the child who is always crying and ruining the peace of mind. The child needs a toy to have fun.
 
-## 1.1 Question and answer
+##  Question and answer
 |Sl.No| Questions| Answer| Objective/constraint/Function|
 |-----|----------|-------|------------------------------|
   1| What must be the weight of the toy?| As light as possible| objective
@@ -53,8 +53,8 @@ Design an interactive toy that must be light in weight , visually look like a ca
 and should be user friendly .This is useful for a kid of age 2-3 years old , dimensions are (1.5)(1.5)(1.5) feet . The budget is around 5000 rupees.
 This toy work under battery source and music plays around 30 seconds at a time . This music play can be heard within 5 meters distance.
 
- # 1.5 Establish Functions
-## Table 5: Identified Functions
+ ## Establish Functions
+##  Identified Functions
 |SL.NO| Functions|
 |-----|---------|
 |01|Toy should walk around|
