@@ -4,3 +4,6 @@ Interactive toy for children because the parents of certain family are having tr
 ## 1.1 Question and answer
 |Sl.No| Questions| Answer| Objective/constraint/Function|
 |-----|----------|-------|------------------------------|
+  1    What must be the weight of the toy?  As light as possible  objective
+ 
+       
