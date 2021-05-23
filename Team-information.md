@@ -1,8 +1,8 @@
-## Team number : 1
+# Team number : 1
 
 ## Project name : Interactive toy
 
-## Participants
+### Participants
 |S.NO| Roll no| Name of student| USN Number|
 |----|--------|----------------|-----------|
 |01|953|Mahesh Mirje|01fe20bec185|
