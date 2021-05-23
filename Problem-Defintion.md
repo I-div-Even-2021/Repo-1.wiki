@@ -34,13 +34,13 @@ Interactive toy for children because the parents of certain family are having tr
 
 ## Identify constraints
 ## Identified constraints
-|SL.no | Constraints|
-|1| Kid is of age 2-3 years old|
-|2| Dimensions 1.5*1.5*1.5 cubic feet|
-|3| Budget is of rupees 5000|
-|4| Operate under battery source|
-|5| Music must be on for 30 seconds at a time|
-|6| Audible range is of order 5 meters|
+|SL.no| Constraints|
+|1|Kid is of age 2-3 years old|
+|2|Dimensions 1.5*1.5*1.5 cubic feet|
+|3|Budget is of rupees 5000|
+|4|Operate under battery source|
+|5|Music must be on for 30 seconds|
+|6|Music audible range is of order 5 meters|
 
 
  
