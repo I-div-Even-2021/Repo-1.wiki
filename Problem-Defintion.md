@@ -1,1 +1,6 @@
-NEED STATEMENT :  The parents of certain family having trouble in handling a kid , so parents decide to have an interactive toy which can entertain the kid. 
+## Need statement:
+Interactive toy for children because the parents of certain family are having trouble handling the child who is always crying and ruining the peace of mind. The child needs atoy to have fun.
+
+## 1.1 Question and answer
+|Sl.No| Questions| Answer| Objective/constraint/Function|
+|-----|----------|-------|------------------------------|
