@@ -1,10 +1,10 @@
 # Team number : 1
 
-## Project name : Interactive toy
+## Project name : Interactive Toys
 
 ![](https://mothergeek-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2018/02/06134547/toys-1920x500.jpg)
 
-### Participants
+### Team members
 |S.NO| Roll no| Name of student| USN Number|
 |----|--------|----------------|-----------|
 |01|953|Mahesh Mirje|01fe20bec185|
